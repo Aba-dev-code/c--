@@ -14,11 +14,11 @@ int main () {
     std::cin >> age;
 
     std::cout << "enter your occupation: ";
-    std::cin >> occupation;
+    std::getline (std::cin, occupation);
 
    std::cout << "Hello, " << name << std::endl;
    std::cout << "You are " << age << " years old." << std::endl;
-    std::cout << "You work as a " << occupation << "." << std::endl;
+    std::cout << "You work as a " << occupation << std::endl;
 
 
 
